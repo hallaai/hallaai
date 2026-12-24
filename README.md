@@ -36,6 +36,12 @@ Ten-plus years across routing, scheduling, forecasting, recommendation and GenAI
 
 ## 🚀 Selected Projects
 
+### 🧾 [The Exploration Tax: When Shopping Agents Explore, Who Pays?](https://github.com/hallaai/exploration-tax)
+
+Working paper on the economics of AI shopping agents. When agents visit stores at random to learn, stores raise prices, so buyers pay for the learning twice. Simulated markets, not peer reviewed. [Paper (PDF)](https://github.com/hallaai/exploration-tax/blob/main/paper/paper.pdf) · [Plain-language article](https://github.com/hallaai/exploration-tax/blob/main/docs/article.md)
+
+**Result:** exploring costs buyers 3.4%, and 56% of that is higher prices.
+
 ### 🎯 [Recommendation & Ranking System](https://github.com/hallaai/rest-recommender)
 
 Multi-stage recommender (two-tower retrieval + hybrid vector/BM25 with RRF, reranked with LambdaMART / DCNv2 / cross-encoders), engineered for single-GPU throughput with kernel-level PyTorch optimisation (Triton, torch.compile, AMP, fused Adam).

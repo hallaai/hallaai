@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sergei Aleshkin</title>
-<meta name="description" content="Sergei Aleshkin, data scientist and ML engineer in Finland. Banking ML, forecasting, optimisation and LLM systems in production, with live projects.">
+<meta name="description" content="Sergei Aleshkin, data scientist and ML engineer in Finland. Banking ML, forecasting, optimisation and LLM systems in production, with live projects and research.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -40,20 +40,23 @@ nav{display:flex;flex-wrap:wrap;gap:0 24px;margin-bottom:clamp(20px,4vw,48px)}na
 <div class="top"><div>
 <h1>Sergei Aleshkin</h1>
 <p>Data scientist and ML engineer in Finland. I turn messy problems in banking, logistics and operations into models that run in production, and I keep them running.</p>
-<div class="act"><a class="btn k" href="#work">See live projects</a><a class="btn" href="https://github.com/hallaai">GitHub</a></div>
+<div class="act"><a class="btn k" href="#work">See projects</a><a class="btn" href="https://github.com/hallaai">GitHub</a></div>
 </div>
 <div><svg id="map" viewBox="0 0 590 500" role="img" aria-label="A delivery route being untangled by an optimiser"></svg>
 <div class="cap"><span><b id="cut">0%</b> <span id="say">shorter route</span></span><button id="again">New stops</button></div>
 <p class="cap" style="margin-bottom:0">A small route optimiser, running now. Tap the map to add a stop.</p></div>
 </div></div></header>
 <main>
-<section class="band" id="work"><div class="in"><h2>Live projects</h2>
+<section class="band" id="work"><div class="in"><h2>Projects and research</h2>
 <article class="proj"><a href="https://hallaai.github.io/kinograph/"><img src="assets/kinograph.jpg" width="1200" height="860" alt="Kinograph showing the people and films that connect Dead Man with Parasite"></a>
 <div><h3>Kinograph</h3><p>A movie recommender that ranks films the way PageRank ranks web pages, and shows you why. Name two titles you like and it finds the people and ideas that connect them.</p><p class="dim">27,537 titles, 49,778 people and 391,557 links. Everything after the build runs in the browser.</p>
 <div class="act"><a class="btn" href="https://hallaai.github.io/kinograph/">Open Kinograph</a><a class="btn" href="https://github.com/hallaai/kinograph">Code</a></div></div></article>
 <article class="proj"><a href="https://hallaai.github.io/eventgpt-finetune/"><img src="assets/eventgpt-finetune.jpg" width="1280" height="800" alt="EventGPT fine-tune page with accuracy before and after fine-tuning"></a>
 <div><h3>EventGPT fine-tune</h3><p>A tool that lets a bank fine-tune the EventGPT model on its own customer events, on its own servers, and checks honestly whether that beats gradient boosting.</p><p class="dim">On public churn data, fine-tuning raised AUC from 0.804 to 0.816. CatBoost reached 0.843, and the page says so. EventGPT itself is by Denis Burakov.</p>
 <div class="act"><a class="btn" href="https://hallaai.github.io/eventgpt-finetune/">Open EventGPT fine-tune</a><a class="btn" href="https://github.com/hallaai/eventgpt-finetune">Code</a></div></div></article>
+<article class="proj"><a href="https://github.com/hallaai/exploration-tax"><img src="assets/exploration-tax.jpg" width="1280" height="720" alt="Chart: buyers with a price-strict AI agent come out ahead once about 42% of buyers use one"></a>
+<div><h3>The Exploration Tax</h3><p>A working paper on the economics of AI shopping agents. When an agent tries stores at random to learn, stores notice and raise prices, so buyers pay for the learning twice.</p><p class="dim">In simulated markets with five sellers, exploring cost buyers 3.4%, and 56% of that came from higher prices. An agent that is strict on price pays off once about 42% of buyers use one. Not peer reviewed.</p>
+<div class="act"><a class="btn" href="https://github.com/hallaai/exploration-tax/blob/main/paper/paper.pdf">Read the paper</a><a class="btn" href="https://github.com/hallaai/exploration-tax/blob/main/docs/article.md">Plain-language version</a><a class="btn" href="https://github.com/hallaai/exploration-tax">Code</a></div></div></article>
 </div></section>
 <section class="band nums"><div class="in"><h2>Results at work</h2><div class="grid">
 <div><b>40%+</b>better than baseline in demand and booking forecasts, with under 10% MAPE at 7 days</div>
