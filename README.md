@@ -1,6 +1,6 @@
 # Hi there, I'm Sergei Aleshkin 👋
 
-### Optimization & ML Engineer · 10+ Years in Production ML & Operations Research
+### Optimization & ML Engineer · Production ML & Operations Research
 
 `Vehicle Routing` · `Forecasting` · `Recommendation` · `GenAI / LLM` · `MLOps`
 
@@ -20,7 +20,7 @@ Ten-plus years across routing, scheduling, forecasting, recommendation and GenAI
 
 ## 🛠 Skills
 
-**Languages:** Python · SQL · NoSQL · C# / .NET · PySpark
+**Languages:** Python · R · C# / .NET · PySpark
 
 **Optimization & OR:** LP · MILP/MIP · Constraint Programming (OR-Tools CP-SAT) · Metaheuristics (Simulated Annealing, Local Search) · Column Generation · Benders · Lagrangian · Gurobi / CPLEX / SCIP · PuLP
 
