@@ -68,6 +68,14 @@ Agentic RAG over large news/document corpora: the LLM reformulates queries, sear
 
 ---
 
+## 🔒 Available on request
+
+Some work is private for now. I can walk you through it in a call or share the repository.
+
+- **Weekly demand forecasting on the Walmart M5 data**: 30,490 item-store series, 12 weeks ahead, nine methods with a fair backtest. The data files stay out of the repository because of the competition terms.
+
+---
+
 ## 🎓 Education
 
 **MSc Applied Physics & Mathematics** — MIPT (Moscow Institute of Physics and Technology), 2010
