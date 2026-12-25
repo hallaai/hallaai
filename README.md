@@ -75,7 +75,11 @@ Agentic RAG over large news/document corpora: the LLM reformulates queries, sear
 
 Some work is private for now. I can walk you through it in a call or share the repository.
 
-- **Weekly demand forecasting on the Walmart M5 data**: 30,490 item-store series, 12 weeks ahead, nine methods with a fair backtest. The data files stay out of the repository because of the competition terms.
+- **Weekly demand forecasting on the Walmart M5 data.** 30,490 item-store series, 12 weeks ahead, nine methods on a rolling-origin backtest.
+  - Best single model: global LightGBM, 41.1% WAPE on the test window (AutoETS 43.3%, seasonal naive 62.2%); best in all five windows.
+  - Best range quality: LightGBM + Chronos-Bolt ensemble, pinball loss 27.0%, 80% coverage as targeted.
+  - Sparse items: recent zero-weeks items sell 30–68% more afterwards, so all methods look low there. Decide on calibrated quantiles and bias, not WAPE alone.
+  - Data files stay out of the repository because of the competition terms. Access on request.
 
 ---
 
