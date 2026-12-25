@@ -36,17 +36,23 @@ Ten-plus years across routing, scheduling, forecasting, recommendation and GenAI
 
 ## 🚀 Selected Projects
 
-### 🧾 [The Exploration Tax: When Shopping Agents Explore, Who Pays?](https://github.com/hallaai/exploration-tax)
-
-Working paper on the economics of AI shopping agents. When agents visit stores at random to learn, stores raise prices, so buyers pay for the learning twice. Simulated markets, not peer reviewed. [Paper (PDF)](https://github.com/hallaai/exploration-tax/blob/main/paper/paper.pdf) · [Plain-language article](https://github.com/hallaai/exploration-tax/blob/main/docs/article.md)
-
-**Result:** exploring costs buyers 3.4%, and 56% of that is higher prices.
-
 ### 🔍 [Ranking Claims Audit](https://hallaai.github.io/ranking-claims-audit/)
 
 Three published claims from Meta and Booking.com about ranking systems, checked on public data with placebos and planted effects. Runs on two CPU cores. [Code](https://github.com/hallaai/ranking-claims-audit)
 
 **Result:** the feature group with the best offline gain added 0.2% clicks; one that looked useless offline added 9.7%.
+
+### 🛡️ [Fraud Arena](https://hallaai.github.io/fraud-arena/)
+
+Attacker agents design money-laundering schemes in a simulated bank, a detector learns to catch them, and an investigator explains each alert with claims that plain code verifies. Synthetic data. [Code](https://github.com/hallaai/fraud-arena)
+
+**Result:** training against adaptive attackers raised detection from 47–60% to 78–89% at the same 1% alert budget (one run).
+
+### 🧾 [The Exploration Tax: When Shopping Agents Explore, Who Pays?](https://github.com/hallaai/exploration-tax)
+
+Working paper on the economics of AI shopping agents. When agents visit stores at random to learn, stores raise prices, so buyers pay for the learning twice. Simulated markets, not peer reviewed. [Paper (PDF)](https://github.com/hallaai/exploration-tax/blob/main/paper/paper.pdf) · [Plain-language article](https://github.com/hallaai/exploration-tax/blob/main/docs/article.md)
+
+**Result:** exploring costs buyers 3.4%, and 56% of that is higher prices.
 
 ### 🎯 [Recommendation & Ranking System](https://github.com/hallaai/rest-recommender)
 
