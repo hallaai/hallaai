@@ -51,9 +51,9 @@ nav{display:flex;flex-wrap:wrap;gap:0 24px;margin-bottom:clamp(20px,4vw,48px)}na
 <article class="proj"><a href="https://hallaai.github.io/kinograph/"><img src="assets/kinograph.jpg" width="1200" height="860" alt="Kinograph showing the people and films that connect Dead Man with Parasite"></a>
 <div><h3>Kinograph</h3><p>A movie recommender that ranks films the way PageRank ranks web pages, and shows you why. Name two titles you like and it finds the people and ideas that connect them.</p><p class="dim">27,537 titles, 49,778 people and 391,557 links. Everything after the build runs in the browser.</p>
 <div class="act"><a class="btn" href="https://hallaai.github.io/kinograph/">Open Kinograph</a><a class="btn" href="https://github.com/hallaai/kinograph">Code</a></div></div></article>
-<article class="proj" id="audit"><a class="live" href="https://github.com/hallaai/ranking-claims-audit"><img src="assets/ranking-claims-audit.jpg" width="1280" height="800" alt="Ranking claims audit page: six features with their offline score and the clicks they earned"></a>
+<article class="proj" id="audit"><a href="https://hallaai.github.io/ranking-claims-audit/"><img src="assets/ranking-claims-audit.jpg" width="1280" height="800" alt="Ranking claims audit page: six features with their offline score and the clicks they earned"></a>
 <div><h3>Ranking claims audit</h3><p>Three published claims from Meta and Booking.com about ranking systems, checked on public data. Pick the feature you would ship, then see what it did to clicks.</p><p class="dim">The feature with the best offline score added 0.2% clicks. One that looked useless added 9.7%. My first test of a Meta claim turned out to be blind, and the page shows how I found out.</p>
-<div class="act"><a class="btn live" href="https://github.com/hallaai/ranking-claims-audit">Open the audit</a><a class="btn" href="https://github.com/hallaai/ranking-claims-audit">Code</a></div></div></article>
+<div class="act"><a class="btn" href="https://hallaai.github.io/ranking-claims-audit/">Open the audit</a><a class="btn" href="https://github.com/hallaai/ranking-claims-audit">Code</a></div></div></article>
 <article class="proj"><a href="https://hallaai.github.io/eventgpt-finetune/"><img src="assets/eventgpt-finetune.jpg" width="1280" height="800" alt="EventGPT fine-tune page with accuracy before and after fine-tuning"></a>
 <div><h3>EventGPT fine-tune</h3><p>A tool that lets a bank fine-tune the EventGPT model on its own customer events, on its own servers, and checks honestly whether that beats gradient boosting.</p><p class="dim">On public churn data, fine-tuning raised AUC from 0.804 to 0.816. CatBoost reached 0.843, and the page says so. EventGPT itself is by Denis Burakov.</p>
 <div class="act"><a class="btn" href="https://hallaai.github.io/eventgpt-finetune/">Open EventGPT fine-tune</a><a class="btn" href="https://github.com/hallaai/eventgpt-finetune">Code</a></div></div></article>
@@ -102,8 +102,6 @@ function fresh(){P=[];for(let k=0;P.length<34&&k<4000;k++){const p=[30+Math.rand
 $('again').onclick=fresh;
 $('map').onclick=e=>{if(P.length>=80)return;const r=$('map').getBoundingClientRect();P.push([Math.round((e.clientX-r.left)/r.width*590),Math.round((e.clientY-r.top)/r.height*500)]);const n=P.length-1,old=len();T.push(n);first+=len()-old;run()};
 fresh();
-// link to the audit page as soon as its GitHub Pages site is on; until then the links open the repository
-fetch('/ranking-claims-audit/').then(r=>{if(r.ok)document.querySelectorAll('.live').forEach(a=>a.href='/ranking-claims-audit/')}).catch(()=>{});
 }
 </script>
 </body>
