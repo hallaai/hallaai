@@ -42,6 +42,12 @@ Working paper on the economics of AI shopping agents. When agents visit stores a
 
 **Result:** exploring costs buyers 3.4%, and 56% of that is higher prices.
 
+### 🔍 [Ranking Claims Audit](https://github.com/hallaai/ranking-claims-audit)
+
+Three published claims from Meta and Booking.com about ranking systems, checked on public data with placebos and planted effects. Runs on two CPU cores.
+
+**Result:** the feature group with the best offline gain added 0.2% clicks; one that looked useless offline added 9.7%.
+
 ### 🎯 [Recommendation & Ranking System](https://github.com/hallaai/rest-recommender)
 
 Multi-stage recommender (two-tower retrieval + hybrid vector/BM25 with RRF, reranked with LambdaMART / DCNv2 / cross-encoders), engineered for single-GPU throughput with kernel-level PyTorch optimisation (Triton, torch.compile, AMP, fused Adam).
