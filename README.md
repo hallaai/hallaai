@@ -78,6 +78,6 @@ Agentic RAG over large news/document corpora: the LLM reformulates queries, sear
 
 ## 🌍 Languages
 
-English & Spanish (fluent) · Italian (professional) · Russian (native) · Finnish (basic)
+English · Spanish · Italian · Russian · Finnish
 
 *Domains: logistics & supply chain · retail / e-commerce · travel · banking & fintech · manufacturing*
