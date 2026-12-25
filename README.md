@@ -60,7 +60,7 @@ Multi-stage recommender (two-tower retrieval + hybrid vector/BM25 with RRF, rera
 
 **Impact:** 6.9x faster embedding classifier · 3.3x faster DCNv2 ranker · MiniGPT MFU 9% to 30%.
 
-### 🤖 [Document RAG & LLM Agents](https://github.com/hallaai/news-rag-flow)
+### 🤖 Document RAG & LLM Agents *(available on request)*
 
 Agentic RAG over large news/document corpora: the LLM reformulates queries, searches several streams (vector, BM25, tags, entities), fuses with RRF, re-ranks, and verifies its own citations. Vision-LLM chart extraction, LLM-agnostic, governance built in.
 
