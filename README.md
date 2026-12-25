@@ -54,6 +54,9 @@ Working paper on the economics of AI shopping agents. When agents visit stores a
 
 **Result:** exploring costs buyers 3.4%, and 56% of that is higher prices.
 
+### ⚡ [GPU Performance Lab (AMD ROCm)](https://github.com/hallaai/amd-gpu-perf-lab)
+HIP kernels, BLAS choices, Triton tuning and rocprofv3 profiling on a Radeon PRO V710. Embedding classifier 22.5 to 3.25 ms; MiniGPT 238 to 70 ms.
+
 ### 🎯 [Recommendation & Ranking System](https://github.com/hallaai/rest-recommender)
 
 Multi-stage recommender (two-tower retrieval + hybrid vector/BM25 with RRF, reranked with LambdaMART / DCNv2 / cross-encoders), engineered for single-GPU throughput with kernel-level PyTorch optimisation (Triton, torch.compile, AMP, fused Adam).
