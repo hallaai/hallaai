@@ -50,7 +50,7 @@ Attacker agents design money-laundering schemes in a simulated bank, a detector 
 
 ### 🧾 [The Exploration Tax: When Shopping Agents Explore, Who Pays?](https://github.com/hallaai/exploration-tax)
 
-Working paper on the economics of AI shopping agents. When agents visit stores at random to learn, stores raise prices, so buyers pay for the learning twice. Simulated markets, not peer reviewed. [Paper (PDF)](https://github.com/hallaai/exploration-tax/blob/main/paper/paper.pdf) · [Plain-language article](https://github.com/hallaai/exploration-tax/blob/main/docs/article.md)
+Working paper on the economics of AI shopping agents. When agents visit stores at random to learn, stores raise prices, so buyers pay for the learning twice. Simulated markets. [Paper (PDF)](https://github.com/hallaai/exploration-tax/blob/main/paper/paper.pdf) · [Plain-language article](https://github.com/hallaai/exploration-tax/blob/main/docs/article.md)
 
 **Result:** exploring costs buyers 3.4%, and 56% of that is higher prices.
 
