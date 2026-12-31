@@ -45,10 +45,10 @@
     <!-- +register blocking -->
     <circle cx="500" cy="176" r="15" fill="#d7e24a"/>
     <text x="500" y="220" fill="#d8d2c2" font-size="26" text-anchor="middle" font-weight="600">reg. blocking</text>
-    <!-- tuned (just under ceiling) -->
-    <circle cx="820" cy="104" r="18" fill="#8bd450"/>
-    <text x="820" y="150" fill="#d8d2c2" font-size="26" text-anchor="middle" font-weight="600">tuned</text>
-    <text x="820" y="78"  fill="#8bd450" font-size="34" text-anchor="middle" font-weight="800">9,450</text>
+    <!-- tuned (just under ceiling); labels placed below-left to clear the yellow roof line -->
+    <circle cx="820" cy="110" r="18" fill="#8bd450"/>
+    <text x="820" y="156" fill="#d8d2c2" font-size="26" text-anchor="middle" font-weight="600">tuned</text>
+    <text x="820" y="186" fill="#8bd450" font-size="34" text-anchor="middle" font-weight="800">9,450</text>
   </g>
 
   <!-- caption: short, large -->
