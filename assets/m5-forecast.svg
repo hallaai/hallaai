@@ -1,75 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="860" viewBox="0 0 1280 860" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0c1016"/>
       <stop offset="1" stop-color="#0b0e13"/>
     </linearGradient>
     <linearGradient id="band" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#4db1e8" stop-opacity="0.26"/>
-      <stop offset="1" stop-color="#4db1e8" stop-opacity="0.04"/>
+      <stop offset="0" stop-color="#4db1e8" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#4db1e8" stop-opacity="0.05"/>
     </linearGradient>
   </defs>
 
-  <rect width="1280" height="800" fill="url(#bg)"/>
-  <circle cx="1130" cy="80" r="320" fill="#4db1e8" opacity="0.06"/>
+  <rect width="1280" height="860" fill="url(#bg)"/>
+  <circle cx="1130" cy="90" r="320" fill="#4db1e8" opacity="0.06"/>
 
-  <!-- Title -->
-  <text x="90" y="98" fill="#e9edf4" font-size="54" font-weight="800" letter-spacing="-1">Weekly demand forecasting</text>
-  <text x="92" y="142" fill="#4db1e8" font-size="27" font-weight="700">30,490 series · 12 weeks ahead · rolling-origin backtest</text>
+  <!-- Title: large, high-contrast -->
+  <text x="70" y="104" fill="#e9edf4" font-size="60" font-weight="800" letter-spacing="-1">Weekly demand forecasting</text>
+  <text x="72" y="154" fill="#4db1e8" font-size="34" font-weight="700">30,490 series · 12 weeks ahead</text>
 
   <!-- ===== forecast chart ===== -->
-  <g transform="translate(150,210)">
+  <g transform="translate(150,250)">
     <!-- axes -->
-    <line x1="0" y1="0" x2="0" y2="360" stroke="#2a2f3a" stroke-width="2"/>
-    <line x1="0" y1="360" x2="990" y2="360" stroke="#2a2f3a" stroke-width="2"/>
-    <text x="-24" y="4" fill="#7b8494" font-size="15" transform="rotate(-90 -24,4)" text-anchor="end">weekly units →</text>
+    <line x1="0" y1="0" x2="0" y2="330" stroke="#333a46" stroke-width="3"/>
+    <line x1="0" y1="330" x2="1010" y2="330" stroke="#333a46" stroke-width="3"/>
 
     <!-- split: history | forecast horizon -->
-    <line x1="560" y1="0" x2="560" y2="360" stroke="#3a4150" stroke-width="2" stroke-dasharray="4 6"/>
-    <text x="280" y="-14" fill="#7b8494" font-size="15" text-anchor="middle">history</text>
-    <text x="775" y="-14" fill="#9fd0f0" font-size="15" text-anchor="middle">12-week forecast</text>
+    <line x1="560" y1="0" x2="560" y2="330" stroke="#444c5c" stroke-width="2.5" stroke-dasharray="4 7"/>
+    <text x="280" y="-18" fill="#9aa4b2" font-size="26" text-anchor="middle" font-weight="600">history</text>
+    <text x="790" y="-18" fill="#9fd0f0" font-size="26" text-anchor="middle" font-weight="600">12-week forecast</text>
 
     <!-- 80% prediction interval (forecast side) -->
-    <path d="M560 150
-             C 640 140, 700 160, 760 150
-             C 830 140, 900 150, 980 120
-             L 980 250
-             C 900 240, 830 250, 760 258
-             C 700 262, 640 258, 560 230 Z" fill="url(#band)"/>
-    <text x="900" y="300" fill="#4db1e8" font-size="15" text-anchor="middle" opacity="0.9">80% interval</text>
+    <path d="M560 130
+             C 650 120, 710 140, 775 130
+             C 850 120, 930 128, 1010 100
+             L 1010 232
+             C 930 224, 850 232, 775 240
+             C 710 244, 650 240, 560 210 Z" fill="url(#band)"/>
+    <text x="860" y="285" fill="#4db1e8" font-size="24" text-anchor="middle" font-weight="600">80% interval</text>
 
     <!-- actual history line -->
-    <path d="M0 220 L 70 200 L 140 250 L 210 180 L 280 215 L 350 160 L 420 205 L 490 150 L 560 190"
-          fill="none" stroke="#e9edf4" stroke-width="3" stroke-linejoin="round"/>
-    <!-- forecast median (dashed, continues) -->
-    <path d="M560 190 C 640 188, 700 200, 760 196 C 830 190, 900 196, 980 178"
-          fill="none" stroke="#8bd450" stroke-width="3.5" stroke-dasharray="2 8" stroke-linecap="round"/>
+    <path d="M0 200 L 70 178 L 140 232 L 210 158 L 280 196 L 350 138 L 420 186 L 490 128 L 560 170"
+          fill="none" stroke="#e9edf4" stroke-width="4" stroke-linejoin="round"/>
+    <!-- forecast median (dashed) -->
+    <path d="M560 170 C 650 168, 710 182, 775 176 C 850 168, 930 176, 1010 156"
+          fill="none" stroke="#8bd450" stroke-width="5" stroke-dasharray="2 9" stroke-linecap="round"/>
+  </g>
 
-    <!-- legend -->
-    <g font-size="15">
-      <line x1="30" y1="396" x2="66" y2="396" stroke="#e9edf4" stroke-width="3"/>
-      <text x="74" y="401" fill="#c7cfdb">actual</text>
-      <line x1="170" y1="396" x2="206" y2="396" stroke="#8bd450" stroke-width="3.5" stroke-dasharray="2 8"/>
-      <text x="214" y="401" fill="#c7cfdb">forecast (LightGBM + Chronos-Bolt)</text>
-    </g>
+  <!-- legend: large -->
+  <g transform="translate(150,630)" font-size="26">
+    <line x1="0" y1="-8" x2="44" y2="-8" stroke="#e9edf4" stroke-width="4"/>
+    <text x="56" y="0" fill="#c7cfdb" font-weight="600">actual</text>
+    <line x1="210" y1="-8" x2="254" y2="-8" stroke="#8bd450" stroke-width="5" stroke-dasharray="2 9"/>
+    <text x="266" y="0" fill="#c7cfdb" font-weight="600">forecast — LightGBM + Chronos-Bolt</text>
   </g>
 
   <!-- ===== WAPE comparison (lower is better) ===== -->
-  <g transform="translate(150,656)">
-    <text x="0" y="-8" fill="#7b8494" font-size="16">WAPE on the held-out window — lower is better</text>
+  <g transform="translate(150,690)" font-size="26">
+    <text x="0" y="0" fill="#9aa4b2" font-size="24" font-weight="600">WAPE — lower is better</text>
     <!-- LightGBM (best) -->
-    <text x="0" y="24" fill="#c7cfdb" font-size="15">global LightGBM</text>
-    <rect x="200" y="12" width="411" height="16" rx="5" fill="#8bd450"/>
-    <text x="625" y="25" fill="#8bd450" font-size="15" font-weight="800">41.1%</text>
+    <text x="0" y="46" fill="#c7cfdb">LightGBM</text>
+    <rect x="300" y="26" width="360" height="26" rx="7" fill="#8bd450"/>
+    <text x="676" y="48" fill="#8bd450" font-weight="800">41.1%</text>
     <!-- AutoETS -->
-    <text x="0" y="56" fill="#c7cfdb" font-size="15">AutoETS</text>
-    <rect x="200" y="44" width="433" height="16" rx="5" fill="#4db1e8" opacity="0.8"/>
-    <text x="647" y="57" fill="#9fd0f0" font-size="15">43.3%</text>
+    <text x="0" y="96" fill="#c7cfdb">AutoETS</text>
+    <rect x="300" y="76" width="380" height="26" rx="7" fill="#4db1e8" opacity="0.85"/>
+    <text x="696" y="98" fill="#9fd0f0">43.3%</text>
     <!-- seasonal naive -->
-    <text x="0" y="88" fill="#c7cfdb" font-size="15">seasonal naive</text>
-    <rect x="200" y="76" width="622" height="16" rx="5" fill="#5b6472"/>
-    <text x="836" y="89" fill="#9aa4b2" font-size="15">62.2%</text>
+    <text x="0" y="146" fill="#c7cfdb">seasonal naive</text>
+    <rect x="300" y="126" width="545" height="26" rx="7" fill="#5b6472"/>
+    <text x="861" y="148" fill="#9aa4b2">62.2%</text>
   </g>
-
-  <text x="150" y="770" fill="#5b6472" font-size="15">won in all five windows · 80% coverage as targeted · sparse items the weak spot</text>
 </svg>
