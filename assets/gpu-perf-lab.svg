@@ -1,66 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="860" viewBox="0 0 1280 860" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#14130c"/>
       <stop offset="1" stop-color="#0d0e12"/>
     </linearGradient>
     <linearGradient id="roofglow" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#f3c948" stop-opacity="0.22"/>
+      <stop offset="0" stop-color="#f3c948" stop-opacity="0.20"/>
       <stop offset="1" stop-color="#f3c948" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
-  <rect width="1280" height="720" fill="url(#bg)"/>
-  <circle cx="1120" cy="80" r="300" fill="#f3c948" opacity="0.05"/>
+  <rect width="1280" height="860" fill="url(#bg)"/>
+  <circle cx="1120" cy="90" r="320" fill="#f3c948" opacity="0.05"/>
 
-  <!-- Title -->
-  <text x="90" y="92" fill="#e9edf4" font-size="52" font-weight="800" letter-spacing="-1">GPU performance lab</text>
-  <text x="92" y="134" fill="#f3c948" font-size="26" font-weight="700">Climbing toward the hardware ceiling</text>
+  <!-- Title: large, high-contrast -->
+  <text x="70" y="104" fill="#e9edf4" font-size="62" font-weight="800" letter-spacing="-1">GPU performance lab</text>
+  <text x="72" y="156" fill="#f3c948" font-size="36" font-weight="700">Climbing toward the hardware ceiling</text>
 
   <!-- ===== Roofline plot ===== -->
-  <!-- plot frame -->
-  <g transform="translate(150,210)">
+  <g transform="translate(150,250)">
     <!-- axes -->
-    <line x1="0" y1="0" x2="0" y2="360" stroke="#3a3a30" stroke-width="2"/>
-    <line x1="0" y1="360" x2="980" y2="360" stroke="#3a3a30" stroke-width="2"/>
-    <text x="-28" y="12" fill="#9a968a" font-size="16" transform="rotate(-90 -28,12)" text-anchor="end">performance →</text>
-    <text x="490" y="404" fill="#9a968a" font-size="16" text-anchor="middle">optimization effort →</text>
+    <line x1="0" y1="0" x2="0" y2="430" stroke="#4a4a3c" stroke-width="3"/>
+    <line x1="0" y1="430" x2="1010" y2="430" stroke="#4a4a3c" stroke-width="3"/>
+    <text x="-40" y="20" fill="#b4afa0" font-size="26" transform="rotate(-90 -40,20)" text-anchor="end" font-weight="600">performance</text>
+    <text x="505" y="494" fill="#b4afa0" font-size="26" text-anchor="middle" font-weight="600">optimization effort →</text>
 
-    <!-- roofline: memory-bound ramp -> compute ceiling -->
-    <!-- glow under the roof -->
-    <path d="M0 300 L 360 60 L 980 60 L 980 360 L 0 360 Z" fill="url(#roofglow)"/>
-    <path d="M0 300 L 360 60 L 980 60" fill="none" stroke="#f3c948" stroke-width="4" stroke-linejoin="round"/>
-    <text x="640" y="44" fill="#f3c948" font-size="17" font-weight="700" text-anchor="middle">hardware ceiling — peak GFLOP/s</text>
-
-    <!-- measured points climbing under the ceiling -->
-    <!-- naive -->
-    <circle cx="70"  cy="330" r="10" fill="#e07a4a"/>
-    <text x="70"  y="356" fill="#c9c4b6" font-size="14" text-anchor="middle">naive</text>
-    <text x="70"  y="312" fill="#e9edf4" font-size="14" text-anchor="middle" font-weight="700">455</text>
-    <!-- +LDS tiling -->
-    <circle cx="250" cy="248" r="10" fill="#e9b949"/>
-    <text x="250" y="274" fill="#c9c4b6" font-size="14" text-anchor="middle">+ LDS tiling</text>
-    <!-- +register blocking -->
-    <circle cx="470" cy="150" r="10" fill="#d7e24a"/>
-    <text x="470" y="176" fill="#c9c4b6" font-size="14" text-anchor="middle">+ reg. blocking</text>
-    <!-- tuned (just under ceiling) -->
-    <circle cx="770" cy="92" r="12" fill="#8bd450"/>
-    <text x="770" y="120" fill="#c9c4b6" font-size="14" text-anchor="middle">tuned</text>
-    <text x="848" y="97" fill="#8bd450" font-size="17" text-anchor="start" font-weight="800">9,450 GFLOP/s</text>
+    <!-- roofline: memory-bound ramp -> flat compute ceiling -->
+    <path d="M0 360 L 360 70 L 1010 70 L 1010 430 L 0 430 Z" fill="url(#roofglow)"/>
+    <path d="M0 360 L 360 70 L 1010 70" fill="none" stroke="#f3c948" stroke-width="6" stroke-linejoin="round"/>
+    <text x="560" y="48" fill="#f3c948" font-size="28" font-weight="800" text-anchor="middle">hardware ceiling</text>
 
     <!-- trajectory -->
-    <path d="M70 330 C 160 300, 190 280, 250 248 S 400 185, 470 150 S 690 108, 770 92"
-          fill="none" stroke="#6b6a5a" stroke-width="2.5" stroke-dasharray="2 7" stroke-linecap="round"/>
+    <path d="M70 388 C 170 356, 210 330, 280 292 S 430 212, 500 176 S 720 118, 820 104"
+          fill="none" stroke="#7a7866" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
 
-    <!-- small gap-to-ceiling tick at the best point -->
-    <line x1="770" y1="78" x2="770" y2="62" stroke="#8bd450" stroke-width="2" opacity="0.7"/>
+    <!-- points, big labels -->
+    <!-- naive -->
+    <circle cx="70"  cy="388" r="15" fill="#e07a4a"/>
+    <text x="70"  y="430" fill="#d8d2c2" font-size="26" text-anchor="middle" font-weight="600">naive</text>
+    <text x="70"  y="360" fill="#e9edf4" font-size="30" text-anchor="middle" font-weight="800">455</text>
+    <!-- +LDS tiling -->
+    <circle cx="280" cy="292" r="15" fill="#e9b949"/>
+    <text x="280" y="336" fill="#d8d2c2" font-size="26" text-anchor="middle" font-weight="600">LDS tiling</text>
+    <!-- +register blocking -->
+    <circle cx="500" cy="176" r="15" fill="#d7e24a"/>
+    <text x="500" y="220" fill="#d8d2c2" font-size="26" text-anchor="middle" font-weight="600">reg. blocking</text>
+    <!-- tuned (just under ceiling) -->
+    <circle cx="820" cy="104" r="18" fill="#8bd450"/>
+    <text x="820" y="150" fill="#d8d2c2" font-size="26" text-anchor="middle" font-weight="600">tuned</text>
+    <text x="820" y="78"  fill="#8bd450" font-size="34" text-anchor="middle" font-weight="800">9,450</text>
   </g>
 
-  <!-- caption strip -->
-  <text x="150" y="650" fill="#9a968a" font-size="18">
-    FP32 GEMM 4096³ · 455 → 9,450 GFLOP/s · MiniGPT step 238 → 70 ms, ~30% MFU
-  </text>
-  <text x="150" y="682" fill="#6b6a5a" font-size="15">
-    AMD Radeon PRO V710 · ROCm · HIP · Triton · rocprofv3 · every point a measured run
-  </text>
+  <!-- caption: short, large -->
+  <text x="150" y="770" fill="#c9c4b6" font-size="28" font-weight="600">FP32 GEMM 4096³ · 455 → 9,450 GFLOP/s</text>
+  <text x="150" y="812" fill="#8a887a" font-size="24">MiniGPT step 238 → 70 ms, ~30% MFU · measured on AMD Radeon PRO V710</text>
 </svg>
