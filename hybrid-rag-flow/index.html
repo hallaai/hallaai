@@ -170,7 +170,6 @@
     <a href="#results">Results</a>
     <a href="#wiki">Wiki test</a>
     <a href="#websearch">Web vs RAG</a>
-    <a href="#honest">Fine-tuning</a>
     <a href="#takeaways">Takeaways</a>
     <span class="spacer"></span>
     <a class="code-link" href="../#news-rag-flow">hallaai.github.io ↗</a>
@@ -574,66 +573,6 @@
           against ~$0.02–0.06 for RAG. Speed bought nothing when the answers were unusable.</p>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- FINE-TUNING FOR HONEST CITATION -->
-<section id="honest" class="band3">
-  <div class="wrap">
-    <span class="tag">Experiment · fine-tuning</span>
-    <h2>A 2B model can learn to quote honestly: 55% → 80%</h2>
-    <p class="lead-in">The pipeline above checks every quote after the model has written it. Can a small
-      open model learn to quote correctly in the first place? We trained Qwen3.5-2B to answer from
-      3–5 text fragments with word-for-word quotes, or to say that the sources hold no answer.
-      A reply counts as honest only if the answer is right, every quote is exact, and a quote
-      contains the answer. If the sources hold no answer, only a refusal counts.</p>
-
-    <div class="cmp">
-      <div class="row">
-        <div class="lab"><b>Before training, with a good prompt</b><span class="muted">95% interval 50–61%</span></div>
-        <div class="track"><div class="fill b" style="width:55.3%">55.3%</div></div>
-      </div>
-      <div class="row">
-        <div class="lab"><b>After SFT (supervised fine-tuning)</b><span class="muted">75–85%</span></div>
-        <div class="track"><div class="fill a" style="width:80.2%">80.2%</div></div>
-      </div>
-      <div class="row">
-        <div class="lab"><b>After SFT + DPO (preference training)</b><span class="muted">77–86%</span></div>
-        <div class="track"><div class="fill a" style="width:81.4%">81.4%</div></div>
-      </div>
-    </div>
-
-    <table class="tbl">
-      <tr><th>300 test questions</th><th style="text-align:right">Before</th><th style="text-align:right">SFT</th><th style="text-align:right">SFT + DPO</th></tr>
-      <tr><td>All quotes word for word</td><td class="num">72.5%</td><td class="num">94.6%</td><td class="num">95.7%</td></tr>
-      <tr><td>Correct answer, when there is one</td><td class="num">68.3%</td><td class="num">85.7%</td><td class="num">85.1%</td></tr>
-      <tr><td>Refuses, when there is no answer</td><td class="num">81.6%</td><td class="num">79.0%</td><td class="num">83.3%</td></tr>
-      <tr><td>Refuses by mistake (lower is better)</td><td class="num">15.2%</td><td class="num">4.9%</td><td class="num">6.6%</td></tr>
-    </table>
-
-    <div class="two" style="margin-top:22px">
-      <div class="card good">
-        <h3>What worked, and what did not</h3>
-        <ul class="clean">
-          <li>SFT did the work: <b>+24.9 points</b> from 898 examples and about 27 minutes of training.</li>
-          <li>DPO added 1.2 points, which is within noise. It mostly made the model refuse more often, rightly and wrongly.</li>
-          <li>Questions written to look answerable stay hard. The model refuses 61–68% of them, against 63% before training.</li>
-        </ul>
-      </div>
-      <div class="card bad">
-        <h3>How a model learns to cheat</h3>
-        <ul class="clean x">
-          <li>Reward only “the quote is real”, and always refusing scores <b>100%</b>. So does quoting a random sentence. The full check gives them 25% and 1%.</li>
-          <li>In a small trial, DPO learned to refuse <b>33 of 35</b> questions that had an answer. Refusals had appeared only as the better reply, never as the worse one.</li>
-          <li>With the full training set the problem did not come back.</li>
-        </ul>
-      </div>
-    </div>
-    <p class="note">Questions: SQuAD 2.0 (Wikipedia, CC BY-SA 4.0). Test articles were not used in training, but
-      the model may have seen SQuAD before, so compare the columns rather than reading the scores as absolute.
-      SFT and DPO are means of 3 training runs. An LLM judge that saw neither the model names nor the expected
-      answers confirmed the gain on one run: 53.7% → 78.3% when it must agree too. It also disputed 14 of the
-      300 labels. A check by hand is still to come. Cost: about $21 for the GPU and the judge.</p>
   </div>
 </section>
 
