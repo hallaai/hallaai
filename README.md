@@ -70,7 +70,7 @@ Multi-stage recommender (two-tower retrieval + hybrid vector/BM25 with RRF, rera
 
 Agentic RAG over large news/document corpora: the LLM reformulates queries, searches several streams (vector, BM25, tags, entities), fuses with RRF, re-ranks, and verifies its own citations. Vision-LLM chart extraction, LLM-agnostic, governance built in.
 
-**Impact:** 88% vs 65% correct answers over classic RAG.
+**Impact:** 88% vs 70% correct answers over classic RAG.
 
 ---
 

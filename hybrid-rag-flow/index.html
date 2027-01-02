@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>News RAG Flow — agentic retrieval that beats classic RAG</title>
-<meta name="description" content="An agentic, hierarchical RAG pipeline over news and complex documents: multi-stream hybrid search, vision for charts and tables, named-entity extraction, question reformulation, verified citations and built-in governance. 88% vs 65% over classic RAG on document QA.">
+<meta name="description" content="An agentic, hierarchical RAG pipeline over news and complex documents: multi-stream hybrid search, vision for charts and tables, named-entity extraction, question reformulation, verified citations and built-in governance. 88% vs 70% over classic RAG on document QA.">
 <style>
   :root{
     --bg:#0f1115; --panel:#171a21; --panel2:#1e222b; --ink:#e9edf4; --muted:#9aa4b2;
@@ -192,7 +192,7 @@
     </div>
 
     <div class="stats">
-      <div class="stat"><div class="n good">88%</div><div class="l">correct on document QA vs 65% for classic RAG</div></div>
+      <div class="stat"><div class="n good">88%</div><div class="l">correct on document QA vs 70% for classic RAG</div></div>
       <div class="stat"><div class="n">0.89</div><div class="l">source precision, multilayer vs 0.60 simple</div></div>
       <div class="stat"><div class="n blue">712</div><div class="l">news articles indexed across 6 outlets</div></div>
       <div class="stat"><div class="n">4</div><div class="l">retrieval streams fused per question</div></div>
@@ -391,15 +391,14 @@
       right passage far more often. The choice of LLM matters too: a stronger reasoning model drives
       the agentic drill-down better and scores higher (at higher cost).</p>
     <table class="tbl">
-      <tr><th>Document-QA pipeline (18 PDFs, 1,914 pages)</th><th style="text-align:right">Correct</th></tr>
+      <tr><th>Document-QA pipeline (18 PDFs, 1,914 pages)</th><th style="text-align:right">Score</th></tr>
       <tr><td class="best">Best retrieval — routing + re-rank + vision + images</td><td class="num best">0.89</td></tr>
       <tr><td>Wiki + cited source pages</td><td class="num">0.79</td></tr>
       <tr><td>Classic text-chunk RAG</td><td class="num">0.72</td></tr>
       <tr><td>Wiki only (no source lookup)</td><td class="num">0.64</td></tr>
     </table>
-    <p class="muted" style="font-size:.9rem">The headline "88% vs 65%" is this gap stated as a
-      round comparison between the full vision-enabled retrieval and a classic text-only baseline on
-      the chart- and table-heavy report set.</p>
+    <p class="muted" style="font-size:.9rem">The table gives partial credit. Counting only fully correct answers,
+      the best pipeline gets 88% and classic RAG 70%, on 77 questions read by Gemini.</p>
   </div>
 </section>
 
@@ -668,7 +667,7 @@
       weak default on real documents. Reading charts with vision, filtering on entities and metadata,
       fusing multiple retrieval streams, and verifying every quote is what turns retrieval from a
       plausible-sounding summariser into something an analyst can actually trust — <strong>88% vs
-      65%</strong> where it counts.</p>
+      70%</strong> where it counts.</p>
   </div>
 </section>
 
